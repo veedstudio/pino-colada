@@ -29,7 +29,7 @@
     "pretty-printer"
   ],
   "devDependencies": {
-    "@hapi/hapi": "^18.0.0",
+    "@hapi/hapi": "^21.4.4",
     "hapi-pino": "^6.3.0",
     "merry": "^4.0.0",
     "pino-http": "^4.3.0",
