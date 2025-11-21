@@ -33,7 +33,7 @@
     "hapi-pino": "^6.3.0",
     "merry": "^4.0.0",
     "pino-http": "^4.3.0",
-    "standard": "^14.0.0"
+    "standard": "^17.1.2"
   },
   "dependencies": {
     "chalk": "^5.0.1",
